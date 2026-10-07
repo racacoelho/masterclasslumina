@@ -33,6 +33,7 @@ export const LuminaLandingPage = () => {
         <MasterySection />
         <CourseDetailsSection />
         <CasoRealSection />
+        <FirstOrderSection />
         <TargetAudienceSection />
         <OriginStorySection />
         <IncludedSection />
