@@ -1,3 +1,5 @@
+import paraQuemESalao from '@/assets/para-quem-e-salao.webp';
+
 export const TargetAudienceSection = () => {
   const audiences = [
     { title: 'profissionais de extensão capilar.', text: 'Para quem já trabalha com extensões e busca mais precisão e consistência.' },
@@ -25,8 +27,8 @@ export const TargetAudienceSection = () => {
 
         <div className="order-1 lg:order-2 relative min-h-[58vh] lg:min-h-[92vh]">
           <img
-            src="/lovable-uploads/45eae578-51d4-4111-aa69-39729f649e3a.png"
-            alt="Profissional de extensão capilar no ambiente de trabalho"
+            src={paraQuemESalao}
+            alt="Profissional avalia o caimento das mechas iluminadas de uma cliente no salão"
             loading="lazy"
             decoding="async"
             className="absolute inset-0 w-full h-full object-cover"
