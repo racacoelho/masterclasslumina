@@ -6,6 +6,7 @@ import { ApplicationVideoSection } from './sections/ApplicationVideoSection';
 import { MasterySection } from './sections/MasterySection';
 import { CourseDetailsSection } from './sections/CourseDetailsSection';
 import { CasoRealSection } from './sections/CasoRealSection';
+import { FirstOrderSection } from './sections/FirstOrderSection';
 import { TargetAudienceSection } from './sections/TargetAudienceSection';
 import { OriginStorySection } from './sections/OriginStorySection';
 import { IncludedSection } from './sections/IncludedSection';
@@ -32,6 +33,7 @@ export const LuminaLandingPage = () => {
         <MasterySection />
         <CourseDetailsSection />
         <CasoRealSection />
+        <FirstOrderSection />
         <TargetAudienceSection />
         <OriginStorySection />
         <IncludedSection />
