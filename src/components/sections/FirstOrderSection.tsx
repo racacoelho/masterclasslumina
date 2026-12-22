@@ -1,5 +1,5 @@
 import { WHATSAPP_URL } from '@/lib/contact';
-import { trackEvent } from '@/lib/tracking';
+import { trackWhatsApp } from '@/lib/tracking';
 
 const lead = 'Certificada, você não compra kit. Você monta a primeira construção.';
 
@@ -35,7 +35,7 @@ export const FirstOrderSection = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="lumina-btn-light"
-                onClick={() => trackEvent('click_whatsapp')}
+                onClick={trackWhatsApp}
               >
                 Quero saber qual par faz sentido pra minha cadeira
               </a>

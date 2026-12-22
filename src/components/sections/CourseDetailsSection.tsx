@@ -1,6 +1,5 @@
+import { getCheckoutUrl } from '@/lib/checkout';
 import { trackCheckout, trackEvent } from '@/lib/tracking';
-
-const CHECKOUT_URL = 'https://pay.kiwify.com.br/hK6DKTn';
 
 export const CourseDetailsSection = () => {
   const modules = [
@@ -68,7 +67,7 @@ export const CourseDetailsSection = () => {
         </div>
 
         <div className="mt-16 md:mt-20 lumina-reveal">
-          <a href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer" className="lumina-btn-primary" onClick={trackCheckout} onFocus={() => trackEvent('view_curriculum')}>
+          <a href={getCheckoutUrl()} target="_blank" rel="noopener noreferrer" className="lumina-btn-primary" onClick={trackCheckout} onFocus={() => trackEvent('view_curriculum')}>
             quero me capacitar
           </a>
         </div>

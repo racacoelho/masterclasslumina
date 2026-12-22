@@ -1,9 +1,8 @@
 import { useEffect, useRef } from 'react';
 import heroVideoMobile from '@/assets/hero-video-iphone-v2.mp4';
 import heroFirstFrame from '@/assets/hero-first-frame.jpg';
+import { getCheckoutUrl } from '@/lib/checkout';
 import { trackCheckout, trackEvent } from '@/lib/tracking';
-
-const CHECKOUT_URL = 'https://pay.kiwify.com.br/hK6DKTn';
 
 export const HeroSection = () => {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -99,7 +98,7 @@ export const HeroSection = () => {
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8">
-            <a href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer" className="lumina-btn-light" onClick={trackCheckout}>
+            <a href={getCheckoutUrl()} target="_blank" rel="noopener noreferrer" className="lumina-btn-light" onClick={trackCheckout}>
               quero me capacitar
             </a>
             <button

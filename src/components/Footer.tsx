@@ -1,4 +1,5 @@
 import { WHATSAPP_URL } from '@/lib/contact';
+import { trackWhatsApp } from '@/lib/tracking';
 
 export const Footer = () => {
   return (
@@ -42,6 +43,7 @@ export const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="lumina-nav-link"
+              onClick={trackWhatsApp}
             >
               Fale conosco
             </a>

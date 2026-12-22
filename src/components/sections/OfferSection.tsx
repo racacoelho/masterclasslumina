@@ -1,8 +1,7 @@
 import { useEffect, useRef } from 'react';
+import { getCheckoutUrl } from '@/lib/checkout';
 import { WHATSAPP_URL } from '@/lib/contact';
-import { trackCheckout, trackEvent } from '@/lib/tracking';
-
-const CHECKOUT_URL = 'https://pay.kiwify.com.br/hK6DKTn';
+import { trackCheckout, trackEvent, trackWhatsApp } from '@/lib/tracking';
 
 
 export const OfferSection = () => {
@@ -26,6 +25,7 @@ export const OfferSection = () => {
     'acesso vitalício às aulas',
     'certificado digital',
     'suporte por WhatsApp',
+    'garantia de 30 dias',
   ];
 
   return (
@@ -51,11 +51,11 @@ export const OfferSection = () => {
           <div className="lumina-reveal">
             <p className="font-serif text-[4rem] md:text-[5.5rem] leading-[0.95] text-background">R$247</p>
             <p className="mt-5 text-[0.95rem] tracking-[0.06em] text-background/55 font-light">
-              À vista no Pix. Ou em até 4x no cartão.
+              À vista no Pix ou no cartão. Ou 4x de R$67,23 no cartão, com acréscimo.
             </p>
 
             <a
-              href={CHECKOUT_URL}
+              href={getCheckoutUrl()}
               target="_blank"
               rel="noopener noreferrer"
               className="lumina-btn-light mt-12 w-full sm:w-auto"
@@ -64,7 +64,7 @@ export const OfferSection = () => {
               quero me capacitar
             </a>
 
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="lumina-link-quiet mt-7 block text-background/55 hover:text-background" onClick={() => trackEvent('click_whatsapp')}>
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="lumina-link-quiet mt-7 block text-background/55 hover:text-background" onClick={trackWhatsApp}>
               falar com uma especialista →
             </a>
 

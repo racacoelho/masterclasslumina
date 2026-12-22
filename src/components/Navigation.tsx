@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import { getCheckoutUrl } from '@/lib/checkout';
 import { trackCheckout } from '@/lib/tracking';
 
 const navLinks = [
@@ -8,8 +9,6 @@ const navLinks = [
   { label: 'Sobre', href: '#sobre' },
   { label: 'Dúvidas', href: '#faq' },
 ];
-
-const CHECKOUT_URL = 'https://pay.kiwify.com.br/hK6DKTn';
 
 export const Navigation = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -66,7 +65,7 @@ export const Navigation = () => {
 
           <div className="hidden lg:block">
             <a
-              href={CHECKOUT_URL}
+              href={getCheckoutUrl()}
               target="_blank"
               rel="noopener noreferrer"
               className={`${isScrolled ? 'lumina-btn-outline' : 'lumina-btn-outline-light'} !px-7 !py-3`}

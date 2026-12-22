@@ -1,9 +1,8 @@
-import { trackEvent } from '@/lib/tracking';
+import { getCheckoutUrl } from '@/lib/checkout';
+import { trackCheckout, trackEvent } from '@/lib/tracking';
 import anatomiaPreview from '@/assets/mapa/anatomia-parcial.png.asset.json';
 import mapaPreview from '@/assets/mapa/mapa-parcial.png.asset.json';
 import fichaPreview from '@/assets/mapa/ficha-parcial.png.asset.json';
-
-const CHECKOUT_URL = 'https://pay.kiwify.com.br/hK6DKTn';
 
 export const MapaSection = () => {
   const groups = [
@@ -60,11 +59,14 @@ export const MapaSection = () => {
 
             <div className="mt-10">
               <a
-                href={CHECKOUT_URL}
+                href={getCheckoutUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="lumina-btn-primary w-full sm:w-auto"
-                onClick={() => trackEvent('click_mapa')}
+                onClick={() => {
+                  trackEvent('click_mapa');
+                  trackCheckout();
+                }}
               >
                 Conhecer a formação e adicionar o Mapa
               </a>

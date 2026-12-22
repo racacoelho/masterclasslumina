@@ -4,7 +4,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { trackEvent } from '@/lib/tracking';
+import { trackEvent, trackWhatsApp } from '@/lib/tracking';
 import { WHATSAPP_URL } from '@/lib/contact';
 
 export const FAQSection = () => {
@@ -27,7 +27,7 @@ export const FAQSection = () => {
     },
     {
       question: "Quais são as formas de pagamento?",
-      answer: "Você pode pagar via PIX (com desconto) ou cartão de crédito em até 3x de R$ 82,00 sem juros."
+      answer: "R$247 à vista, no Pix ou no cartão. No cartão você também pode parcelar em até 4x de R$67,23, com acréscimo."
     },
     {
       question: "Recebo certificado ao finalizar?",
@@ -72,7 +72,7 @@ export const FAQSection = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="lumina-link-quiet"
-                onClick={() => trackEvent('click_whatsapp')}
+                onClick={trackWhatsApp}
               >
                 Ainda tem dúvidas? falar no WhatsApp →
               </a>

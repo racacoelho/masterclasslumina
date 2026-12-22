@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
+import { getCheckoutUrl } from '@/lib/checkout';
 import { trackCheckout } from '@/lib/tracking';
-
-const CHECKOUT_URL = 'https://pay.kiwify.com.br/hK6DKTn';
 
 export const FloatingCTA = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -37,10 +36,10 @@ export const FloatingCTA = () => {
       <div className="flex items-center justify-between gap-4 px-6 py-3">
         <div className="leading-tight">
           <p className="font-serif text-[1.35rem] text-background">R$247</p>
-          <p className="text-[9px] tracking-[0.2em] uppercase text-background/50">3x de R$82</p>
+          <p className="text-[9px] tracking-[0.2em] uppercase text-background/50">ou 4x de R$67,23</p>
         </div>
         <a
-          href={CHECKOUT_URL}
+          href={getCheckoutUrl()}
           target="_blank"
           rel="noopener noreferrer"
           className="lumina-btn-light !px-6 !py-3 !text-[9.5px]"

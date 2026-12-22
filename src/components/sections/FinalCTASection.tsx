@@ -1,7 +1,6 @@
-import { trackCheckout, trackEvent } from '@/lib/tracking';
+import { getCheckoutUrl } from '@/lib/checkout';
 import { WHATSAPP_URL } from '@/lib/contact';
-
-const CHECKOUT_URL = 'https://pay.kiwify.com.br/hK6DKTn';
+import { trackCheckout, trackWhatsApp } from '@/lib/tracking';
 
 
 export const FinalCTASection = () => (
@@ -17,10 +16,10 @@ export const FinalCTASection = () => (
         Domine o sistema profissional que conecta diagnóstico, base, arquitetura, aplicação e acabamento.
       </p>
       <div className="mt-10 flex flex-col items-center justify-center gap-5 sm:flex-row sm:gap-8">
-        <a href={CHECKOUT_URL} target="_blank" rel="noopener noreferrer" className="lumina-btn-light" onClick={trackCheckout}>
+        <a href={getCheckoutUrl()} target="_blank" rel="noopener noreferrer" className="lumina-btn-light" onClick={trackCheckout}>
           quero me capacitar
         </a>
-        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="lumina-link-quiet text-background/60 hover:text-background" onClick={() => trackEvent('click_whatsapp')}>
+        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="lumina-link-quiet text-background/60 hover:text-background" onClick={trackWhatsApp}>
           falar com uma especialista →
         </a>
       </div>
