@@ -94,7 +94,7 @@ export const HeroSection = () => {
           </h1>
 
           <p className="lumina-lead text-background/75 mt-7 max-w-[30rem]">
-            Do diagnóstico ao acabamento, aprenda o Sistema Dermasilk™ com o padrão profissional Lumina.
+            Formação 100% online para quem já aplica fita adesiva. Do diagnóstico ao acabamento, no Sistema Dermasilk™.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8">
@@ -110,6 +110,15 @@ export const HeroSection = () => {
             >
               conhecer a formação
             </button>
+          </div>
+
+          <div className="mt-8 max-w-[30rem] border-t border-background/20 pt-5">
+            <p className="text-[0.875rem] font-light leading-relaxed text-background/75">
+              R$247 à vista ou 4x de R$67,23 no cartão
+            </p>
+            <p className="mt-2 text-[0.875rem] font-light leading-relaxed text-background/75">
+              certificado digital · acesso vitalício · garantia de 30 dias
+            </p>
           </div>
         </div>
       </div>
